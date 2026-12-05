@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "kind": "developer-tool",
+  "entrypoints": [
+    {
+      "path": "src/bin/codegraph.ts",
+      "purpose": "CLI commands for initialization, indexing and queries"
+    },
+    {
+      "path": "src/index.ts",
+      "purpose": "Public CodeGraph API and orchestration of extraction, persistence and query services"
+    },
+    {
+      "path": "src/mcp/index.ts",
+      "purpose": "MCP server startup, daemon/proxy selection and direct fallback"
+    },
+    {
+      "path": "src/db/schema.sql",
+      "purpose": "SQLite tables and indexes underlying graph queries"
+    },
+    {
+      "path": "agents/architecture/README.md",
+      "purpose": "專案架構、主要流程與修改入口"
+    }
+  ],
+  "commands": {
+    "build": "npm run build",
+    "test": "npm test",
+    "evaluation": "npm run test:eval"
+  }
+}
