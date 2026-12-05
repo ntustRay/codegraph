@@ -1,0 +1,1176 @@
+{
+  "schema": "repotrail/workflow-v1",
+  "snapshotId": "3c863f83c6fd8de920705397f6ac81c9dc29011123ab75d8c7b2008e17caf203",
+  "partial": true,
+  "totals": {
+    "modules": 34,
+    "connections": 100,
+    "annotations": 2
+  },
+  "modules": [
+    {
+      "id": ".",
+      "label": "根目錄"
+    },
+    {
+      "id": ".github",
+      "label": ".github"
+    },
+    {
+      "id": "__tests__",
+      "label": "__tests__"
+    },
+    {
+      "id": "__tests__/fixtures/ambient-decls-ts",
+      "label": "ambient-decls-ts-fixture"
+    },
+    {
+      "id": "__tests__/fixtures/dense-header-ts",
+      "label": "dense-header-fixture"
+    },
+    {
+      "id": "__tests__/fixtures/displacement-ts",
+      "label": "displacement-fixture"
+    },
+    {
+      "id": "__tests__/fixtures/explore-path-pinning",
+      "label": "explore-path-pinning-fixture"
+    },
+    {
+      "id": "__tests__/fixtures/factory-closure-ts",
+      "label": "factory-closure-ts"
+    },
+    {
+      "id": "__tests__/fixtures/oversize-member-ts",
+      "label": "oversize-member-fixture"
+    },
+    {
+      "id": "__tests__/fixtures/payroll-go",
+      "label": "__tests__/fixtures/payroll-go"
+    },
+    {
+      "id": "__tests__/fixtures/starved-cluster-ts",
+      "label": "starved-cluster-fixture"
+    },
+    {
+      "id": "__tests__/fixtures/tail-render-ts",
+      "label": "tail-render-fixture"
+    },
+    {
+      "id": "assets",
+      "label": "assets"
+    },
+    {
+      "id": "codegraph-kernel",
+      "label": "codegraph-kernel"
+    },
+    {
+      "id": "scripts",
+      "label": "scripts"
+    },
+    {
+      "id": "site",
+      "label": "site"
+    },
+    {
+      "id": "src",
+      "label": "src"
+    },
+    {
+      "id": "src/bin",
+      "label": "src/bin"
+    },
+    {
+      "id": "src/context",
+      "label": "src/context"
+    },
+    {
+      "id": "src/db",
+      "label": "src/db"
+    },
+    {
+      "id": "src/extraction",
+      "label": "src/extraction"
+    },
+    {
+      "id": "src/graph",
+      "label": "src/graph"
+    },
+    {
+      "id": "src/installer",
+      "label": "src/installer"
+    },
+    {
+      "id": "src/mcp",
+      "label": "src/mcp"
+    },
+    {
+      "id": "src/resolution",
+      "label": "src/resolution"
+    },
+    {
+      "id": "src/search",
+      "label": "src/search"
+    },
+    {
+      "id": "src/sync",
+      "label": "src/sync"
+    },
+    {
+      "id": "src/telemetry",
+      "label": "src/telemetry"
+    },
+    {
+      "id": "src/ui",
+      "label": "src/ui"
+    },
+    {
+      "id": "src/ui-server",
+      "label": "src/ui-server"
+    },
+    {
+      "id": "src/upgrade",
+      "label": "src/upgrade"
+    },
+    {
+      "id": "telemetry-dashboard",
+      "label": "codegraph-telemetry-dashboard"
+    },
+    {
+      "id": "telemetry-worker",
+      "label": "codegraph-telemetry-worker"
+    },
+    {
+      "id": "ui",
+      "label": "@colbymchenry/codegraph-ui"
+    }
+  ],
+  "connections": [
+    {
+      "from": "__tests__",
+      "to": "src",
+      "kind": "imports",
+      "count": 1525,
+      "evidence": {
+        "path": "__tests__/absent-member-calls.test.ts",
+        "line": 5
+      }
+    },
+    {
+      "from": "__tests__",
+      "to": "src/extraction",
+      "kind": "imports",
+      "count": 974,
+      "evidence": {
+        "path": "__tests__/add-lang-check-grammar.test.ts",
+        "line": 18
+      }
+    },
+    {
+      "from": "__tests__",
+      "to": "src/extraction",
+      "kind": "calls",
+      "count": 682,
+      "evidence": {
+        "path": "__tests__/ambient-module-imports.test.ts",
+        "line": 185
+      }
+    },
+    {
+      "from": "__tests__",
+      "to": "src/mcp",
+      "kind": "imports",
+      "count": 295,
+      "evidence": {
+        "path": "__tests__/adaptive-explore-sizing.test.ts",
+        "line": 31
+      }
+    },
+    {
+      "from": "__tests__",
+      "to": "src/mcp",
+      "kind": "calls",
+      "count": 262,
+      "evidence": {
+        "path": "__tests__/adaptive-explore-sizing.test.ts",
+        "line": 284
+      }
+    },
+    {
+      "from": "__tests__",
+      "to": "src",
+      "kind": "calls",
+      "count": 225,
+      "evidence": {
+        "path": "__tests__/alias-chain-length.test.ts",
+        "line": 31
+      }
+    },
+    {
+      "from": "src/resolution",
+      "to": "src",
+      "kind": "imports",
+      "count": 211,
+      "evidence": {
+        "path": "src/resolution/alias-binding.ts",
+        "line": 22
+      }
+    },
+    {
+      "from": "__tests__",
+      "to": "src/resolution",
+      "kind": "imports",
+      "count": 205,
+      "evidence": {
+        "path": "__tests__/absent-member-calls.test.ts",
+        "line": 8
+      }
+    },
+    {
+      "from": "__tests__",
+      "to": "src/db",
+      "kind": "imports",
+      "count": 126,
+      "evidence": {
+        "path": "__tests__/absent-member-calls.test.ts",
+        "line": 6
+      }
+    },
+    {
+      "from": "__tests__",
+      "to": "src/ui-server",
+      "kind": "imports",
+      "count": 110,
+      "evidence": {
+        "path": "__tests__/angular-router.test.ts",
+        "line": 19
+      }
+    },
+    {
+      "from": "src/extraction",
+      "to": "src",
+      "kind": "imports",
+      "count": 98,
+      "evidence": {
+        "path": "src/extraction/astro-extractor.ts",
+        "line": 1
+      }
+    },
+    {
+      "from": "__tests__",
+      "to": "src/graph",
+      "kind": "imports",
+      "count": 80,
+      "evidence": {
+        "path": "__tests__/angular-router.test.ts",
+        "line": 18
+      }
+    },
+    {
+      "from": "src/ui-server",
+      "to": "src",
+      "kind": "imports",
+      "count": 69,
+      "evidence": {
+        "path": "src/ui-server/api/deadcode.ts",
+        "line": 18
+      }
+    },
+    {
+      "from": "__tests__",
+      "to": "src/resolution",
+      "kind": "calls",
+      "count": 67,
+      "evidence": {
+        "path": "__tests__/ambient-module-imports.test.ts",
+        "line": 59
+      }
+    },
+    {
+      "from": "__tests__",
+      "to": "ui",
+      "kind": "imports",
+      "count": 67,
+      "evidence": {
+        "path": "__tests__/require-default.test.ts",
+        "line": 77
+      }
+    },
+    {
+      "from": "__tests__",
+      "to": "src/graph",
+      "kind": "calls",
+      "count": 52,
+      "evidence": {
+        "path": "__tests__/angular-router.test.ts",
+        "line": 562
+      }
+    },
+    {
+      "from": "src/graph",
+      "to": "src",
+      "kind": "imports",
+      "count": 44,
+      "evidence": {
+        "path": "src/graph/branch-guards.ts",
+        "line": 33
+      }
+    },
+    {
+      "from": "src/mcp",
+      "to": "src",
+      "kind": "imports",
+      "count": 39,
+      "evidence": {
+        "path": "src/mcp/answer-freshness.ts",
+        "line": 4
+      }
+    },
+    {
+      "from": "__tests__",
+      "to": "src/db",
+      "kind": "calls",
+      "count": 37,
+      "evidence": {
+        "path": "__tests__/absent-member-calls.test.ts",
+        "line": 96
+      }
+    },
+    {
+      "from": "__tests__",
+      "to": "src/sync",
+      "kind": "imports",
+      "count": 26,
+      "evidence": {
+        "path": "__tests__/dotdot-folder-names.test.ts",
+        "line": 25
+      }
+    },
+    {
+      "from": "src/mcp",
+      "to": "src/graph",
+      "kind": "imports",
+      "count": 23,
+      "evidence": {
+        "path": "src/mcp/explore-one-symbol.ts",
+        "line": 20
+      }
+    },
+    {
+      "from": "__tests__",
+      "to": "src/installer",
+      "kind": "imports",
+      "count": 20,
+      "evidence": {
+        "path": "__tests__/beta-signup.test.ts",
+        "line": 16
+      }
+    },
+    {
+      "from": "__tests__",
+      "to": "src/search",
+      "kind": "imports",
+      "count": 19,
+      "evidence": {
+        "path": "__tests__/cjk-query-tokens.test.ts",
+        "line": 25
+      }
+    },
+    {
+      "from": "src/extraction",
+      "to": "src/resolution",
+      "kind": "imports",
+      "count": 19,
+      "evidence": {
+        "path": "src/extraction/commonjs-requires.ts",
+        "line": 22
+      }
+    },
+    {
+      "from": "src/resolution",
+      "to": "src/search",
+      "kind": "imports",
+      "count": 19,
+      "evidence": {
+        "path": "src/resolution/ambient-modules.ts",
+        "line": 32
+      }
+    },
+    {
+      "from": "src/resolution",
+      "to": "src/extraction",
+      "kind": "imports",
+      "count": 18,
+      "evidence": {
+        "path": "src/resolution/c-fnptr-synthesizer.ts",
+        "line": 91
+      }
+    },
+    {
+      "from": "src/resolution",
+      "to": "src/db",
+      "kind": "imports",
+      "count": 17,
+      "evidence": {
+        "path": "src/resolution/c-fnptr-synthesizer.ts",
+        "line": 85
+      }
+    },
+    {
+      "from": "src/ui-server",
+      "to": "src/search",
+      "kind": "imports",
+      "count": 17,
+      "evidence": {
+        "path": "src/ui-server/api/entrypoints.ts",
+        "line": 40
+      }
+    },
+    {
+      "from": "src/ui-server",
+      "to": "src/graph",
+      "kind": "imports",
+      "count": 14,
+      "evidence": {
+        "path": "src/ui-server/api/deadcode.ts",
+        "line": 20
+      }
+    },
+    {
+      "from": "__tests__",
+      "to": "src/ui-server",
+      "kind": "calls",
+      "count": 13,
+      "evidence": {
+        "path": "__tests__/angular-router.test.ts",
+        "line": 375
+      }
+    },
+    {
+      "from": "src",
+      "to": "src/resolution",
+      "kind": "imports",
+      "count": 12,
+      "evidence": {
+        "path": "src/engine.ts",
+        "line": 9
+      }
+    },
+    {
+      "from": "src",
+      "to": "src/extraction",
+      "kind": "imports",
+      "count": 11,
+      "evidence": {
+        "path": "src/engine.ts",
+        "line": 8
+      }
+    },
+    {
+      "from": "__tests__",
+      "to": "__tests__/fixtures/starved-cluster-ts",
+      "kind": "calls",
+      "count": 9,
+      "evidence": {
+        "path": "__tests__/daemon-older-version.test.ts",
+        "line": 109
+      }
+    },
+    {
+      "from": "__tests__",
+      "to": "src/upgrade",
+      "kind": "imports",
+      "count": 9,
+      "evidence": {
+        "path": "__tests__/remove-binary.test.ts",
+        "line": 14
+      }
+    },
+    {
+      "from": "src/bin",
+      "to": "src/graph",
+      "kind": "imports",
+      "count": 9,
+      "evidence": {
+        "path": "src/bin/codegraph.ts",
+        "line": 75
+      }
+    },
+    {
+      "from": "src/bin",
+      "to": "src/mcp",
+      "kind": "imports",
+      "count": 9,
+      "evidence": {
+        "path": "src/bin/codegraph.ts",
+        "line": 32
+      }
+    },
+    {
+      "from": "__tests__",
+      "to": "src/bin",
+      "kind": "calls",
+      "count": 8,
+      "evidence": {
+        "path": "__tests__/fatal-handler.test.ts",
+        "line": 13
+      }
+    },
+    {
+      "from": "__tests__",
+      "to": "src/bin",
+      "kind": "imports",
+      "count": 8,
+      "evidence": {
+        "path": "__tests__/fatal-handler.test.ts",
+        "line": 3
+      }
+    },
+    {
+      "from": "src/db",
+      "to": "src",
+      "kind": "imports",
+      "count": 8,
+      "evidence": {
+        "path": "src/db/index.ts",
+        "line": 10
+      }
+    },
+    {
+      "from": "src/db",
+      "to": "src/search",
+      "kind": "imports",
+      "count": 8,
+      "evidence": {
+        "path": "src/db/queries.ts",
+        "line": 22
+      }
+    },
+    {
+      "from": "src/mcp",
+      "to": "src/db",
+      "kind": "imports",
+      "count": 8,
+      "evidence": {
+        "path": "src/mcp/engine.ts",
+        "line": 19
+      }
+    },
+    {
+      "from": "__tests__",
+      "to": "src/installer",
+      "kind": "calls",
+      "count": 7,
+      "evidence": {
+        "path": "__tests__/beta-signup.test.ts",
+        "line": 82
+      }
+    },
+    {
+      "from": "src",
+      "to": "src/db",
+      "kind": "imports",
+      "count": 7,
+      "evidence": {
+        "path": "src/directory.ts",
+        "line": 12
+      }
+    },
+    {
+      "from": "src/bin",
+      "to": "src",
+      "kind": "imports",
+      "count": 7,
+      "evidence": {
+        "path": "src/bin/codegraph.ts",
+        "line": 49
+      }
+    },
+    {
+      "from": "src/context",
+      "to": "src",
+      "kind": "imports",
+      "count": 7,
+      "evidence": {
+        "path": "src/context/formatter.ts",
+        "line": 7
+      }
+    },
+    {
+      "from": "__tests__",
+      "to": "src/context",
+      "kind": "imports",
+      "count": 6,
+      "evidence": {
+        "path": "__tests__/cjk-query-tokens.test.ts",
+        "line": 23
+      }
+    },
+    {
+      "from": "src/bin",
+      "to": "src/ui",
+      "kind": "imports",
+      "count": 6,
+      "evidence": {
+        "path": "src/bin/codegraph.ts",
+        "line": 58
+      }
+    },
+    {
+      "from": "src/graph",
+      "to": "src/search",
+      "kind": "imports",
+      "count": 6,
+      "evidence": {
+        "path": "src/graph/dead-code.ts",
+        "line": 105
+      }
+    },
+    {
+      "from": "src/search",
+      "to": "src",
+      "kind": "imports",
+      "count": 6,
+      "evidence": {
+        "path": "src/search/query-parser.ts",
+        "line": 31
+      }
+    },
+    {
+      "from": "src/sync",
+      "to": "src",
+      "kind": "imports",
+      "count": 6,
+      "evidence": {
+        "path": "src/sync/watch-policy.ts",
+        "line": 19
+      }
+    },
+    {
+      "from": "src/bin",
+      "to": "src/extraction",
+      "kind": "imports",
+      "count": 5,
+      "evidence": {
+        "path": "src/bin/codegraph.ts",
+        "line": 64
+      }
+    },
+    {
+      "from": "src/context",
+      "to": "src/graph",
+      "kind": "imports",
+      "count": 5,
+      "evidence": {
+        "path": "src/context/index.ts",
+        "line": 24
+      }
+    },
+    {
+      "from": "src/mcp",
+      "to": "src/search",
+      "kind": "imports",
+      "count": 5,
+      "evidence": {
+        "path": "src/mcp/explore-one-symbol.ts",
+        "line": 19
+      }
+    },
+    {
+      "from": "src/mcp",
+      "to": "src/sync",
+      "kind": "imports",
+      "count": 5,
+      "evidence": {
+        "path": "src/mcp/project-lifecycle.ts",
+        "line": 8
+      }
+    },
+    {
+      "from": "src/ui-server",
+      "to": "src/extraction",
+      "kind": "imports",
+      "count": 5,
+      "evidence": {
+        "path": "src/ui-server/highlight/bounded-tokenize.ts",
+        "line": 18
+      }
+    },
+    {
+      "from": "__tests__",
+      "to": "telemetry-worker",
+      "kind": "imports",
+      "count": 4,
+      "evidence": {
+        "path": "__tests__/telemetry-services.test.ts",
+        "line": 19
+      }
+    },
+    {
+      "from": "src",
+      "to": "src/graph",
+      "kind": "imports",
+      "count": 4,
+      "evidence": {
+        "path": "src/index.ts",
+        "line": 48
+      }
+    },
+    {
+      "from": "src",
+      "to": "src/sync",
+      "kind": "imports",
+      "count": 4,
+      "evidence": {
+        "path": "src/directory.ts",
+        "line": 11
+      }
+    },
+    {
+      "from": "src/installer",
+      "to": "src/sync",
+      "kind": "imports",
+      "count": 4,
+      "evidence": {
+        "path": "src/installer/index.ts",
+        "line": 31
+      }
+    },
+    {
+      "from": "src/mcp",
+      "to": "src/extraction",
+      "kind": "imports",
+      "count": 4,
+      "evidence": {
+        "path": "src/mcp/index-version-warning.ts",
+        "line": 2
+      }
+    },
+    {
+      "from": "__tests__",
+      "to": "src/telemetry",
+      "kind": "imports",
+      "count": 3,
+      "evidence": {
+        "path": "__tests__/prompt-hook-daemon.test.ts",
+        "line": 28
+      }
+    },
+    {
+      "from": "src",
+      "to": "src/search",
+      "kind": "imports",
+      "count": 3,
+      "evidence": {
+        "path": "src/index.ts",
+        "line": 57
+      }
+    },
+    {
+      "from": "src/bin",
+      "to": "src/ui-server",
+      "kind": "imports",
+      "count": 3,
+      "evidence": {
+        "path": "src/bin/codegraph.ts",
+        "line": 73
+      }
+    },
+    {
+      "from": "src/context",
+      "to": "src/search",
+      "kind": "imports",
+      "count": 3,
+      "evidence": {
+        "path": "src/context/index.ts",
+        "line": 28
+      }
+    },
+    {
+      "from": "src/db",
+      "to": "src/resolution",
+      "kind": "imports",
+      "count": 3,
+      "evidence": {
+        "path": "src/db/queries.ts",
+        "line": 27
+      }
+    },
+    {
+      "from": "src/extraction",
+      "to": "src/db",
+      "kind": "imports",
+      "count": 3,
+      "evidence": {
+        "path": "src/extraction/index.ts",
+        "line": 21
+      }
+    },
+    {
+      "from": "src/graph",
+      "to": "src/extraction",
+      "kind": "imports",
+      "count": 3,
+      "evidence": {
+        "path": "src/graph/branch-guards.ts",
+        "line": 35
+      }
+    },
+    {
+      "from": "src/mcp",
+      "to": "src/resolution",
+      "kind": "imports",
+      "count": 3,
+      "evidence": {
+        "path": "src/mcp/dynamic-boundaries.ts",
+        "line": 24
+      }
+    },
+    {
+      "from": "src/mcp",
+      "to": "src/telemetry",
+      "kind": "imports",
+      "count": 3,
+      "evidence": {
+        "path": "src/mcp/index.ts",
+        "line": 69
+      }
+    },
+    {
+      "from": "src/mcp",
+      "to": "src/upgrade",
+      "kind": "imports",
+      "count": 3,
+      "evidence": {
+        "path": "src/mcp/index.ts",
+        "line": 70
+      }
+    },
+    {
+      "from": "__tests__",
+      "to": "src/sync",
+      "kind": "calls",
+      "count": 2,
+      "evidence": {
+        "path": "__tests__/dotdot-folder-names.test.ts",
+        "line": 104
+      }
+    },
+    {
+      "from": "__tests__",
+      "to": "src/ui",
+      "kind": "imports",
+      "count": 2,
+      "evidence": {
+        "path": "__tests__/glyphs.test.ts",
+        "line": 11
+      }
+    },
+    {
+      "from": "__tests__",
+      "to": "telemetry-dashboard",
+      "kind": "imports",
+      "count": 2,
+      "evidence": {
+        "path": "__tests__/telemetry-services.test.ts",
+        "line": 33
+      }
+    },
+    {
+      "from": "src",
+      "to": "src/mcp",
+      "kind": "imports",
+      "count": 2,
+      "evidence": {
+        "path": "src/index.ts",
+        "line": 60
+      }
+    },
+    {
+      "from": "src/bin",
+      "to": "src/search",
+      "kind": "imports",
+      "count": 2,
+      "evidence": {
+        "path": "src/bin/codegraph.ts",
+        "line": 56
+      }
+    },
+    {
+      "from": "src/bin",
+      "to": "src/sync",
+      "kind": "imports",
+      "count": 2,
+      "evidence": {
+        "path": "src/bin/codegraph.ts",
+        "line": 57
+      }
+    },
+    {
+      "from": "src/context",
+      "to": "src/extraction",
+      "kind": "imports",
+      "count": 2,
+      "evidence": {
+        "path": "src/context/formatter.ts",
+        "line": 8
+      }
+    },
+    {
+      "from": "src/db",
+      "to": "src/extraction",
+      "kind": "imports",
+      "count": 2,
+      "evidence": {
+        "path": "src/db/queries.ts",
+        "line": 24
+      }
+    },
+    {
+      "from": "src/graph",
+      "to": "src/db",
+      "kind": "imports",
+      "count": 2,
+      "evidence": {
+        "path": "src/graph/queries.ts",
+        "line": 8
+      }
+    },
+    {
+      "from": "src/graph",
+      "to": "src/mcp",
+      "kind": "imports",
+      "count": 2,
+      "evidence": {
+        "path": "src/graph/dynamic-boundary-report.ts",
+        "line": 27
+      }
+    },
+    {
+      "from": "src/graph",
+      "to": "src/resolution",
+      "kind": "imports",
+      "count": 2,
+      "evidence": {
+        "path": "src/graph/dead-code.ts",
+        "line": 107
+      }
+    },
+    {
+      "from": "src/installer",
+      "to": "src/mcp",
+      "kind": "imports",
+      "count": 2,
+      "evidence": {
+        "path": "src/installer/instructions-template.ts",
+        "line": 28
+      }
+    },
+    {
+      "from": "src/ui-server",
+      "to": "src/resolution",
+      "kind": "imports",
+      "count": 2,
+      "evidence": {
+        "path": "src/ui-server/api/steps.ts",
+        "line": 49
+      }
+    },
+    {
+      "from": "src/upgrade",
+      "to": "src",
+      "kind": "imports",
+      "count": 2,
+      "evidence": {
+        "path": "src/upgrade/index.ts",
+        "line": 34
+      }
+    },
+    {
+      "from": "src/upgrade",
+      "to": "src/ui",
+      "kind": "imports",
+      "count": 2,
+      "evidence": {
+        "path": "src/upgrade/index.ts",
+        "line": 33
+      }
+    },
+    {
+      "from": ".",
+      "to": "src/extraction",
+      "kind": "imports",
+      "count": 1,
+      "evidence": {
+        "path": "vitest.config.mts",
+        "line": 4
+      }
+    },
+    {
+      "from": "__tests__",
+      "to": "scripts",
+      "kind": "calls",
+      "count": 1,
+      "evidence": {
+        "path": "__tests__/fixtures/kernel-parity/broken-shapes.py",
+        "line": 110
+      }
+    },
+    {
+      "from": "scripts",
+      "to": "src",
+      "kind": "imports",
+      "count": 1,
+      "evidence": {
+        "path": "scripts/add-lang/dump-ast.mjs",
+        "line": 18
+      }
+    },
+    {
+      "from": "src",
+      "to": "src/context",
+      "kind": "imports",
+      "count": 1,
+      "evidence": {
+        "path": "src/index.ts",
+        "line": 51
+      }
+    },
+    {
+      "from": "src/bin",
+      "to": "src/installer",
+      "kind": "imports",
+      "count": 1,
+      "evidence": {
+        "path": "src/bin/uninstall.ts",
+        "line": 19
+      }
+    },
+    {
+      "from": "src/bin",
+      "to": "src/telemetry",
+      "kind": "imports",
+      "count": 1,
+      "evidence": {
+        "path": "src/bin/codegraph.ts",
+        "line": 69
+      }
+    },
+    {
+      "from": "src/context",
+      "to": "src/db",
+      "kind": "imports",
+      "count": 1,
+      "evidence": {
+        "path": "src/context/index.ts",
+        "line": 23
+      }
+    },
+    {
+      "from": "src/db",
+      "to": "src/sync",
+      "kind": "imports",
+      "count": 1,
+      "evidence": {
+        "path": "src/db/wsl-shared-index.ts",
+        "line": 19
+      }
+    },
+    {
+      "from": "src/extraction",
+      "to": "src/search",
+      "kind": "imports",
+      "count": 1,
+      "evidence": {
+        "path": "src/extraction/tree-sitter.ts",
+        "line": 50
+      }
+    },
+    {
+      "from": "src/installer",
+      "to": "src",
+      "kind": "imports",
+      "count": 1,
+      "evidence": {
+        "path": "src/installer/index.ts",
+        "line": 33
+      }
+    },
+    {
+      "from": "src/installer",
+      "to": "src/telemetry",
+      "kind": "imports",
+      "count": 1,
+      "evidence": {
+        "path": "src/installer/index.ts",
+        "line": 34
+      }
+    },
+    {
+      "from": "src/sync",
+      "to": "src/extraction",
+      "kind": "imports",
+      "count": 1,
+      "evidence": {
+        "path": "src/sync/watcher.ts",
+        "line": 38
+      }
+    },
+    {
+      "from": "src/ui-server",
+      "to": "src/db",
+      "kind": "imports",
+      "count": 1,
+      "evidence": {
+        "path": "src/ui-server/api/session.ts",
+        "line": 31
+      }
+    },
+    {
+      "from": "src/ui-server",
+      "to": "src/sync",
+      "kind": "imports",
+      "count": 1,
+      "evidence": {
+        "path": "src/ui-server/api/events.ts",
+        "line": 52
+      }
+    },
+    {
+      "from": "src/upgrade",
+      "to": "src/mcp",
+      "kind": "imports",
+      "count": 1,
+      "evidence": {
+        "path": "src/upgrade/update-check.ts",
+        "line": 35
+      }
+    }
+  ],
+  "annotations": [
+    {
+      "from": "src",
+      "to": "src/extraction",
+      "label": "Full indexing delegates to the extraction orchestrator",
+      "kind": "index",
+      "state": "current",
+      "reason": "verified",
+      "evidence": {
+        "path": "src/index.ts",
+        "line": 757
+      }
+    },
+    {
+      "from": "src",
+      "to": "src/graph",
+      "label": "Library wires graph queries to the indexed database",
+      "kind": "query",
+      "state": "current",
+      "reason": "verified",
+      "evidence": {
+        "path": "src/index.ts",
+        "line": 313
+      }
+    }
+  ]
+}

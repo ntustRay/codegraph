@@ -1,0 +1,25 @@
+{
+  "publishWorkflow": true,
+  "annotations": [
+    {
+      "from": "src",
+      "to": "src/extraction",
+      "kind": "index",
+      "label": "Full indexing delegates to the extraction orchestrator",
+      "evidence": {
+        "path": "src/index.ts",
+        "fragment": "result = await this.orchestrator.indexAll("
+      }
+    },
+    {
+      "from": "src",
+      "to": "src/graph",
+      "kind": "query",
+      "label": "Library wires graph queries to the indexed database",
+      "evidence": {
+        "path": "src/index.ts",
+        "fragment": "this.graphManager = new GraphQueryManager(this.queries);"
+      }
+    }
+  ]
+}
